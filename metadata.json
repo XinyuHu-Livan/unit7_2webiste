@@ -1,0 +1,6 @@
+{
+  "name": "Floating 3D Sphere Gallery",
+  "description": "A deep-space gallery featuring 100 images distributed in a 3D sphere with smooth rotation, perspective effects, and interactive floating labels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
